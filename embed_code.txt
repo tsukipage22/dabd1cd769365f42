@@ -1,0 +1,8 @@
+Video URL:
+https://tsukipage22.github.io/player/?list=https://raw.githubusercontent.com/tsukipage22/dabd1cd769365f42/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tsukipage22.github.io/player/?list=https://raw.githubusercontent.com/tsukipage22/dabd1cd769365f42/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [SDH]): https://user-images.lasyhost.tech/subtitles/ad36661ceb29a6961da2e9a9a30c62ea.srt
